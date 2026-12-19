@@ -306,8 +306,8 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.70
-        Slash: 0.70
+        Blunt: 0.75
+        Slash: 0.75
         Piercing: 0.70
         Heat: 0.75 #metal does not offer any extra protection against heat.
   - type: ExplosionResistance
@@ -380,7 +380,7 @@
         Piercing: 0.60 # wah wah, second in command should have good armor
         Heat: 0.65
   - type: ExplosionResistance
-    damageCoefficient: 0.75
+    damageCoefficient: 0.82
 
 #Misfits Change /Uncomment/: Re-enabled BoS recon armor for new consolidated Brotherhood Scribe jobs.
 - type: entity
